@@ -1,0 +1,13 @@
+scenario,model,rmse_bp
+Stable Gaussian,PCA,0.209818
+Stable Gaussian,W-PCA,0.212012
+Stable Gaussian,AE joint,0.265772
+Stable Gaussian,R-AE joint,0.27803
+Stable Gaussian,AE,0.25743
+Stable Gaussian,R-AE,0.266862
+Rotating Gaussian,PCA,2.22054
+Rotating Gaussian,W-PCA,2.25183
+Rotating Gaussian,AE joint,2.26361
+Rotating Gaussian,R-AE joint,2.27263
+Rotating Gaussian,AE,2.23612
+Rotating Gaussian,R-AE,2.16129

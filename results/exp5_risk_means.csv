@@ -1,0 +1,148 @@
+scenario,portfolio,model,vol_bp,es_975_bp,rmse_bp,paths
+Stable Gaussian,Bullet,PCA,2.54968,5.90433,0.209818,200
+Stable Gaussian,Barbell,PCA,0.652778,1.51023,0.209818,200
+Stable Gaussian,Ladder,PCA,1.21444,2.82686,0.209818,200
+Stable Gaussian,Bullet,W-PCA,2.55296,5.91234,0.212012,200
+Stable Gaussian,Barbell,W-PCA,0.652539,1.50961,0.212012,200
+Stable Gaussian,Ladder,W-PCA,1.21537,2.82913,0.212012,200
+Stable Gaussian,Bullet,AE joint,2.55867,5.92413,0.265772,200
+Stable Gaussian,Barbell,AE joint,0.654564,1.51315,0.265772,200
+Stable Gaussian,Ladder,AE joint,1.21892,2.83878,0.265772,200
+Stable Gaussian,Bullet,R-AE joint,2.56304,5.93437,0.27803,200
+Stable Gaussian,Barbell,R-AE joint,0.654537,1.51573,0.27803,200
+Stable Gaussian,Ladder,R-AE joint,1.22157,2.84063,0.27803,200
+Stable Gaussian,Bullet,AE,2.55186,5.91036,0.25743,200
+Stable Gaussian,Barbell,AE,0.652837,1.51021,0.25743,200
+Stable Gaussian,Ladder,AE,1.21525,2.82898,0.25743,200
+Stable Gaussian,Bullet,R-AE,2.54944,5.90368,0.266862,200
+Stable Gaussian,Barbell,R-AE,0.651934,1.50813,0.266862,200
+Stable Gaussian,Ladder,R-AE,1.215,2.82839,0.266862,200
+Stable Gaussian,Bullet,Full,2.54006,5.88014,,200
+Stable Gaussian,Barbell,Full,0.651527,1.50748,,200
+Stable Gaussian,Ladder,Full,1.20923,2.81186,,200
+Rotating Gaussian,Bullet,PCA,29.5216,80.8395,2.22054,200
+Rotating Gaussian,Barbell,PCA,6.64317,22.6525,2.22054,200
+Rotating Gaussian,Ladder,PCA,18.7705,53.808,2.22054,200
+Rotating Gaussian,Bullet,W-PCA,29.604,80.6729,2.25183,200
+Rotating Gaussian,Barbell,W-PCA,3.60431,10.0719,2.25183,200
+Rotating Gaussian,Ladder,W-PCA,17.8043,49.8094,2.25183,200
+Rotating Gaussian,Bullet,AE joint,28.5173,77.1329,2.26361,200
+Rotating Gaussian,Barbell,AE joint,4.84772,15.1099,2.26361,200
+Rotating Gaussian,Ladder,AE joint,17.2548,48.1265,2.26361,200
+Rotating Gaussian,Bullet,R-AE joint,29.5609,80.5992,2.27263,200
+Rotating Gaussian,Barbell,R-AE joint,3.5621,9.90065,2.27263,200
+Rotating Gaussian,Ladder,R-AE joint,17.6658,49.3476,2.27263,200
+Rotating Gaussian,Bullet,AE,28.3181,76.4099,2.23612,200
+Rotating Gaussian,Barbell,AE,3.59173,10.0275,2.23612,200
+Rotating Gaussian,Ladder,AE,16.1779,43.9354,2.23612,200
+Rotating Gaussian,Bullet,R-AE,29.11,79.0912,2.16129,200
+Rotating Gaussian,Barbell,R-AE,3.40107,9.29186,2.16129,200
+Rotating Gaussian,Ladder,R-AE,16.0501,43.2946,2.16129,200
+Rotating Gaussian,Bullet,Full,26.6538,71.0642,,200
+Rotating Gaussian,Barbell,Full,3.32248,9.00787,,200
+Rotating Gaussian,Ladder,Full,14.7347,39.1108,,200
+Stable Student-t,Bullet,PCA,2.54955,5.90715,0.209835,200
+Stable Student-t,Barbell,PCA,0.652776,1.51008,0.209835,200
+Stable Student-t,Ladder,PCA,1.21451,2.82891,0.209835,200
+Stable Student-t,Bullet,W-PCA,2.55287,5.91594,0.21203,200
+Stable Student-t,Barbell,W-PCA,0.652533,1.50948,0.21203,200
+Stable Student-t,Ladder,W-PCA,1.21544,2.8315,0.21203,200
+Stable Student-t,Bullet,AE joint,2.57759,5.9775,0.4786,200
+Stable Student-t,Barbell,AE joint,0.66062,1.53229,0.4786,200
+Stable Student-t,Ladder,AE joint,1.23031,2.87211,0.4786,200
+Stable Student-t,Bullet,R-AE joint,2.60393,6.05215,0.501143,200
+Stable Student-t,Barbell,R-AE joint,0.666873,1.55237,0.501143,200
+Stable Student-t,Ladder,R-AE joint,1.24215,2.89927,0.501143,200
+Stable Student-t,Bullet,AE,2.55219,5.91416,0.45878,200
+Stable Student-t,Barbell,AE,0.653058,1.51041,0.45878,200
+Stable Student-t,Ladder,AE,1.21502,2.83014,0.45878,200
+Stable Student-t,Bullet,R-AE,2.55073,5.90814,0.469671,200
+Stable Student-t,Barbell,R-AE,0.65193,1.50835,0.469671,200
+Stable Student-t,Ladder,R-AE,1.21514,2.83029,0.469671,200
+Stable Student-t,Bullet,Full,2.54043,5.88347,,200
+Stable Student-t,Barbell,Full,0.651535,1.5071,,200
+Stable Student-t,Ladder,Full,1.20972,2.81529,,200
+Nonlinear gamma=0,Bullet,PCA,2.55366,5.97303,0.209779,200
+Nonlinear gamma=0,Barbell,PCA,0.653326,1.52596,0.209779,200
+Nonlinear gamma=0,Ladder,PCA,1.21719,2.84486,0.209779,200
+Nonlinear gamma=0,Bullet,W-PCA,2.55685,5.98052,0.211978,200
+Nonlinear gamma=0,Barbell,W-PCA,0.653089,1.52535,0.211978,200
+Nonlinear gamma=0,Ladder,W-PCA,1.21812,2.84733,0.211978,200
+Nonlinear gamma=0,Bullet,AE joint,2.56331,5.99489,0.266755,200
+Nonlinear gamma=0,Barbell,AE joint,0.655101,1.52961,0.266755,200
+Nonlinear gamma=0,Ladder,AE joint,1.22206,2.8573,0.266755,200
+Nonlinear gamma=0,Bullet,R-AE joint,2.56471,6.00243,0.278404,200
+Nonlinear gamma=0,Barbell,R-AE joint,0.655158,1.53014,0.278404,200
+Nonlinear gamma=0,Ladder,R-AE joint,1.22357,2.86351,0.278404,200
+Nonlinear gamma=0,Bullet,AE,2.55535,5.97677,0.258574,200
+Nonlinear gamma=0,Barbell,AE,0.653335,1.52591,0.258574,200
+Nonlinear gamma=0,Ladder,AE,1.21788,2.84688,0.258574,200
+Nonlinear gamma=0,Bullet,R-AE,2.55343,5.97177,0.266864,200
+Nonlinear gamma=0,Barbell,R-AE,0.652496,1.52403,0.266864,200
+Nonlinear gamma=0,Ladder,R-AE,1.21778,2.84639,0.266864,200
+Nonlinear gamma=0,Bullet,Full,2.54452,5.95064,,200
+Nonlinear gamma=0,Barbell,Full,0.652136,1.52333,,200
+Nonlinear gamma=0,Ladder,Full,1.21203,2.83084,,200
+Nonlinear gamma=0.5,Bullet,PCA,10.592,23.4866,0.882459,200
+Nonlinear gamma=0.5,Barbell,PCA,1.31275,4.06375,0.882459,200
+Nonlinear gamma=0.5,Ladder,PCA,5.97151,9.16872,0.882459,200
+Nonlinear gamma=0.5,Bullet,W-PCA,11.1359,26.7484,0.907819,200
+Nonlinear gamma=0.5,Barbell,W-PCA,1.32362,3.94686,0.907819,200
+Nonlinear gamma=0.5,Ladder,W-PCA,6.22671,10.6858,0.907819,200
+Nonlinear gamma=0.5,Bullet,AE joint,10.1711,22.1889,0.294388,200
+Nonlinear gamma=0.5,Barbell,AE joint,1.31146,4.05449,0.294388,200
+Nonlinear gamma=0.5,Ladder,AE joint,5.72631,8.79706,0.294388,200
+Nonlinear gamma=0.5,Bullet,R-AE joint,10.204,22.3426,0.363723,200
+Nonlinear gamma=0.5,Barbell,R-AE joint,1.31556,4.00005,0.363723,200
+Nonlinear gamma=0.5,Ladder,R-AE joint,5.72428,8.80933,0.363723,200
+Nonlinear gamma=0.5,Bullet,AE,10.15,22.1392,0.277424,200
+Nonlinear gamma=0.5,Barbell,AE,1.30945,4.04428,0.277424,200
+Nonlinear gamma=0.5,Ladder,AE,5.71835,8.80466,0.277424,200
+Nonlinear gamma=0.5,Bullet,R-AE,10.1544,22.1482,0.291393,200
+Nonlinear gamma=0.5,Barbell,R-AE,1.3097,4.03408,0.291393,200
+Nonlinear gamma=0.5,Ladder,R-AE,5.7182,8.81216,0.291393,200
+Nonlinear gamma=0.5,Bullet,Full,10.1449,22.1518,,200
+Nonlinear gamma=0.5,Barbell,Full,1.30914,4.02625,,200
+Nonlinear gamma=0.5,Ladder,Full,5.7164,8.81688,,200
+Nonlinear gamma=1,Bullet,PCA,25.032,66.5249,1.62117,200
+Nonlinear gamma=1,Barbell,PCA,9.16644,18.2587,1.62117,200
+Nonlinear gamma=1,Ladder,PCA,21.0762,54.3475,1.62117,200
+Nonlinear gamma=1,Bullet,W-PCA,24.5017,69.8401,1.64192,200
+Nonlinear gamma=1,Barbell,W-PCA,4.61645,8.56966,1.64192,200
+Nonlinear gamma=1,Ladder,W-PCA,21.2562,59.9137,1.64192,200
+Nonlinear gamma=1,Bullet,AE joint,18.3982,38.3297,0.35586,200
+Nonlinear gamma=1,Barbell,AE joint,2.34782,7.61506,0.35586,200
+Nonlinear gamma=1,Ladder,AE joint,10.3603,15.7229,0.35586,200
+Nonlinear gamma=1,Bullet,R-AE joint,18.655,40.1787,0.536745,200
+Nonlinear gamma=1,Barbell,R-AE joint,2.40998,7.33692,0.536745,200
+Nonlinear gamma=1,Ladder,R-AE joint,10.3685,15.8058,0.536745,200
+Nonlinear gamma=1,Bullet,AE,18.3921,38.3072,0.34154,200
+Nonlinear gamma=1,Barbell,AE,2.34664,7.64429,0.34154,200
+Nonlinear gamma=1,Ladder,AE,10.3575,15.7968,0.34154,200
+Nonlinear gamma=1,Bullet,R-AE,18.5309,39.3951,0.496917,200
+Nonlinear gamma=1,Barbell,R-AE,2.38304,7.41281,0.496917,200
+Nonlinear gamma=1,Ladder,R-AE,10.3598,15.8101,0.496917,200
+Nonlinear gamma=1,Bullet,Full,18.3888,38.2479,,200
+Nonlinear gamma=1,Barbell,Full,2.34647,7.62448,,200
+Nonlinear gamma=1,Ladder,Full,10.3561,15.7931,,200
+Nonlinear gamma=1.5,Bullet,PCA,34.8308,97.6619,2.06479,200
+Nonlinear gamma=1.5,Barbell,PCA,13.6471,27.5313,2.06479,200
+Nonlinear gamma=1.5,Ladder,PCA,28.8326,78.5365,2.06479,200
+Nonlinear gamma=1.5,Bullet,W-PCA,34.4992,100.211,2.09203,200
+Nonlinear gamma=1.5,Barbell,W-PCA,12.5961,23.5821,2.09203,200
+Nonlinear gamma=1.5,Ladder,W-PCA,29.1498,82.9005,2.09203,200
+Nonlinear gamma=1.5,Bullet,AE joint,26.0692,56.7405,0.947103,200
+Nonlinear gamma=1.5,Barbell,AE joint,3.71603,10.181,0.947103,200
+Nonlinear gamma=1.5,Ladder,AE joint,14.1913,21.7055,0.947103,200
+Nonlinear gamma=1.5,Bullet,R-AE joint,26.3717,59.4017,0.852413,200
+Nonlinear gamma=1.5,Barbell,R-AE joint,3.79369,9.89951,0.852413,200
+Nonlinear gamma=1.5,Ladder,R-AE joint,14.1494,21.749,0.852413,200
+Nonlinear gamma=1.5,Bullet,AE,26.0238,56.4716,0.928965,200
+Nonlinear gamma=1.5,Barbell,AE,3.67656,10.1915,0.928965,200
+Nonlinear gamma=1.5,Ladder,AE,14.1579,21.7345,0.928965,200
+Nonlinear gamma=1.5,Bullet,R-AE,26.1615,58.0065,0.830074,200
+Nonlinear gamma=1.5,Barbell,R-AE,3.7232,9.96372,0.830074,200
+Nonlinear gamma=1.5,Ladder,R-AE,14.1412,21.7648,0.830074,200
+Nonlinear gamma=1.5,Bullet,Full,25.4396,51.151,,200
+Nonlinear gamma=1.5,Barbell,Full,3.4122,11.0597,,200
+Nonlinear gamma=1.5,Ladder,Full,14.0985,21.7888,,200

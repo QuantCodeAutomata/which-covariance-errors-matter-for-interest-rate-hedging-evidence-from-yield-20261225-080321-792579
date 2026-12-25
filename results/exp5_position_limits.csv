@@ -1,0 +1,5 @@
+law,limit,median_tightness,rho_metric,rho_metric_free,rho_certificate
+Gaussian,2,1,0.996701,0.996701,1
+Gaussian,0.5,0.637426,0.607085,0.998611,0.612636
+Nonlinear,2,1,0.994664,0.99476,1
+Nonlinear,0.5,0.678728,0.562553,0.996959,0.770815
