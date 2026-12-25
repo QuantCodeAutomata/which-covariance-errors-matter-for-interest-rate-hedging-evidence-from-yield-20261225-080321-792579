@@ -70,7 +70,8 @@ def population_diagnostics(
     for limit in (config.POSITION_LIMIT, config.SIM_TIGHT_LIMIT):
         h_star = hedging.hedge_positions(oracle, rho, limit)
         h_full = hedging.hedge_positions(full, rho, limit)
-        for model in DIAGNOSTIC_MODELS:
+        # Full enters against the oracle only, for its mean population regret.
+        for model in (*DIAGNOSTIC_MODELS, r.FULL):
             candidate = covariances[model]
             h = hedging.hedge_positions(candidate, rho, limit)
             population_regret = np.maximum(
@@ -79,6 +80,8 @@ def population_diagnostics(
             for reference, matrix, h_ref in (
                 (ORACLE, oracle, h_star), (FULL_REFERENCE, full, h_full)
             ):
+                if model == r.FULL and reference == FULL_REFERENCE:
+                    continue
                 scores = decision_scores(matrix, candidate, h_ref, h, rho, limit)
                 metric_free, certificate_free = common_face_scores(
                     matrix, candidate, h_ref, h, rho, limit
@@ -191,6 +194,7 @@ def median_correlations(groups: pd.DataFrame) -> pd.DataFrame:
     """Table 8: medians over the 21 model-portfolio groups of every law and reference."""
     keys = ["scenario", "limit", "reference"]
     columns = [c for c in groups.columns if c.startswith("rho_")] + ["median_tightness"]
-    medians = groups.groupby(keys, sort=False)[columns].median().reset_index()
-    medians["groups"] = groups.groupby(keys, sort=False).size().to_numpy()
+    candidates = groups[groups.model.isin(DIAGNOSTIC_MODELS)]
+    medians = candidates.groupby(keys, sort=False)[columns].median().reset_index()
+    medians["groups"] = candidates.groupby(keys, sort=False).size().to_numpy()
     return medians
