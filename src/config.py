@@ -7,6 +7,9 @@ DATA_URL = "https://zenodo.org/records/25585940/files/replication_package.zip?do
 DATA_MD5 = "f331801188b84e198f94a460fe06990e"
 # Directory of the audited daily yield changes inside the archive.
 DATA_MEMBER_DIR = "replication_package/dataset/curves/audited"
+# Monthly scores and hedge positions published with the authors' package, used to
+# separate network-training differences from the rest of the pipeline.
+REFERENCE_SCORES_MEMBER = "replication_package/dataset/results/manuscript/decision/scores.csv.gz"
 # Download cache outside the repository (path).
 DATA_CACHE_DIR = "/tmp/ycurve_cache"
 # Markets, in the order used for random-stream seeding (Section 5.1).

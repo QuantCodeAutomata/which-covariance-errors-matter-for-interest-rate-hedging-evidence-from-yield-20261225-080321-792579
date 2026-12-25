@@ -1,0 +1,14 @@
+panel,rule,reference,median_gap_volatility,lower_volatility,median_gap_ES,lower_ES,median_turnover,reference_median_turnover
+A,Target RMSE,Curve RMSE,0.0296552,2,0.12453,2,0.429803,0.342511
+A,F,Curve RMSE,0.0067103,4,0.0231787,4,0.869407,0.342511
+A,G,Curve RMSE,0.00579776,4,-0.0193333,6,1.19498,0.342511
+A,Regret,Curve RMSE,-0.0113398,7,-0.0423017,6,0.618264,0.342511
+A,Repriced variance,Curve RMSE,-0.0127176,7,-0.0423017,6,0.618264,0.342511
+B,F,Full,0.117389,0,0.240231,0,0.378488,0.181568
+B,G,Full,0.111179,0,0.266746,1,0.880414,0.181568
+B,Regret,Full,0.0137536,3,0.0139185,3,0.534285,0.181568
+B,Repriced variance,Full,0.0134947,3,0.0137757,3,0.545515,0.181568
+B (vs Shrink),F,Shrink,-0.00316268,6,-0.0273203,7,0.378488,0.158881
+B (vs Shrink),G,Shrink,-0.0227889,6,-0.0729707,6,0.880414,0.158881
+B (vs Shrink),Regret,Shrink,-0.0333481,9,-0.129344,9,0.534285,0.158881
+B (vs Shrink),Repriced variance,Shrink,-0.0336069,9,-0.127975,9,0.545515,0.158881

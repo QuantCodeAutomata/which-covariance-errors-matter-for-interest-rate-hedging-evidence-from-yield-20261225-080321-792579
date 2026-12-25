@@ -1,0 +1,55 @@
+market,portfolio,comparison,metric,gap_bp,ci_low,ci_high,p_value,p_holm
+US,Bullet,Regret4 - Curve RMSE,volatility,-0.140938,-0.249979,-0.0441192,0.0072,0.3672
+US,Bullet,Regret4 - Curve RMSE,ES,-0.406735,-0.838374,-0.04954,0.0423,1
+US,Barbell,Regret4 - Curve RMSE,volatility,-0.00255272,-0.0226891,0.0187529,0.814,1
+US,Barbell,Regret4 - Curve RMSE,ES,-0.0151845,-0.0713307,0.044499,0.5955,1
+US,Ladder,Regret4 - Curve RMSE,volatility,-0.0317482,-0.0636521,-0.00527364,0.031,1
+US,Ladder,Regret4 - Curve RMSE,ES,-0.0502227,-0.155348,0.0438146,0.3194,1
+US,Bullet,Regret6 - Full,volatility,-0.00128955,-0.0586317,0.0445537,0.96,1
+US,Bullet,Regret6 - Full,ES,-0.170253,-0.469586,0.0570907,0.199,1
+US,Barbell,Regret6 - Full,volatility,0.0125955,-0.00158463,0.028854,0.1024,1
+US,Barbell,Regret6 - Full,ES,0.0371117,-0.000739843,0.0725605,0.048,1
+US,Ladder,Regret6 - Full,volatility,0.0115398,-0.00487603,0.0274827,0.1636,1
+US,Ladder,Regret6 - Full,ES,-0.0121706,-0.0902615,0.072659,0.7659,1
+US,Bullet,Regret6 - Shrink,volatility,-0.0395294,-0.113088,0.0245952,0.2619,1
+US,Bullet,Regret6 - Shrink,ES,-0.341789,-0.825528,-0.0190101,0.0876,1
+US,Barbell,Regret6 - Shrink,volatility,-0.0345061,-0.0691195,-0.00386362,0.0397,1
+US,Barbell,Regret6 - Shrink,ES,-0.135081,-0.238099,-0.0285318,0.0111,0.555
+US,Ladder,Regret6 - Shrink,volatility,-0.0157029,-0.0388113,0.00591729,0.1707,1
+US,Ladder,Regret6 - Shrink,ES,-0.100167,-0.226661,0.0346692,0.1315,1
+DE,Bullet,Regret4 - Curve RMSE,volatility,-0.00145652,-0.013324,0.0137819,0.8383,1
+DE,Bullet,Regret4 - Curve RMSE,ES,-0.024938,-0.0839611,0.0367202,0.408,1
+DE,Barbell,Regret4 - Curve RMSE,volatility,-0.0633815,-0.117516,-0.00716998,0.0119,0.5831
+DE,Barbell,Regret4 - Curve RMSE,ES,-0.23935,-0.553195,-0.00875215,0.0709,1
+DE,Ladder,Regret4 - Curve RMSE,volatility,0.00226234,-0.00300544,0.00957161,0.4991,1
+DE,Ladder,Regret4 - Curve RMSE,ES,0.000568222,-0.0263973,0.0292564,0.968,1
+DE,Bullet,Regret6 - Full,volatility,0.0159827,-0.0148681,0.0584271,0.5111,1
+DE,Bullet,Regret6 - Full,ES,0.0233276,-0.129491,0.167883,0.7586,1
+DE,Barbell,Regret6 - Full,volatility,-0.000573448,-0.00562252,0.00434415,0.8231,1
+DE,Barbell,Regret6 - Full,ES,-0.00988012,-0.0321184,0.0103872,0.3867,1
+DE,Ladder,Regret6 - Full,volatility,-0.000637031,-0.0207058,0.0181136,0.9436,1
+DE,Ladder,Regret6 - Full,ES,-0.00655291,-0.0817582,0.0568739,0.8443,1
+DE,Bullet,Regret6 - Shrink,volatility,-0.0218021,-0.065961,0.0314524,0.4467,1
+DE,Bullet,Regret6 - Shrink,ES,-0.0782796,-0.2605,0.114522,0.4291,1
+DE,Barbell,Regret6 - Shrink,volatility,-0.0383508,-0.0627931,-0.023093,0.0015,0.0795
+DE,Barbell,Regret6 - Shrink,ES,-0.0985114,-0.185982,-0.0448173,0.0141,0.6768
+DE,Ladder,Regret6 - Shrink,volatility,-0.0241597,-0.056377,0.00518493,0.122,1
+DE,Ladder,Regret6 - Shrink,ES,-0.0733008,-0.183132,0.0261443,0.1743,1
+JP,Bullet,Regret4 - Curve RMSE,volatility,-0.113142,-0.290825,0.0655691,0.2968,1
+JP,Bullet,Regret4 - Curve RMSE,ES,-0.17526,-0.675829,0.210541,0.4346,1
+JP,Barbell,Regret4 - Curve RMSE,volatility,-0.0122388,-0.0201454,-0.00599046,0.0019,0.0988
+JP,Barbell,Regret4 - Curve RMSE,ES,-0.0515591,-0.103303,-0.0170727,0.0257,1
+JP,Ladder,Regret4 - Curve RMSE,volatility,-0.191443,-0.422379,0.0257051,0.1526,1
+JP,Ladder,Regret4 - Curve RMSE,ES,-0.293431,-0.860876,0.0615978,0.2255,1
+JP,Bullet,Regret6 - Full,volatility,-0.0840048,-0.244102,0.113782,0.4083,1
+JP,Bullet,Regret6 - Full,ES,0.0248273,-0.770241,0.902351,0.9469,1
+JP,Barbell,Regret6 - Full,volatility,0.00227597,-0.0031645,0.00822969,0.4196,1
+JP,Barbell,Regret6 - Full,ES,0.00592728,-0.0209504,0.0319799,0.6716,1
+JP,Ladder,Regret6 - Full,volatility,0.0893492,-0.0368849,0.200355,0.1751,1
+JP,Ladder,Regret6 - Full,ES,0.247663,-0.162746,0.68642,0.2379,1
+JP,Bullet,Regret6 - Shrink,volatility,-0.724541,-1.82932,0.094028,0.2006,1
+JP,Bullet,Regret6 - Shrink,ES,-1.07475,-3.21004,0.364844,0.258,1
+JP,Barbell,Regret6 - Shrink,volatility,-0.21084,-0.343199,-0.0389421,0.0007,0.0378
+JP,Barbell,Regret6 - Shrink,ES,-0.566481,-1.16118,-0.0916356,0.0303,1
+JP,Ladder,Regret6 - Shrink,volatility,-0.360542,-1.16697,0.271682,0.3615,1
+JP,Ladder,Regret6 - Shrink,ES,-0.705603,-2.00085,0.461672,0.2549,1

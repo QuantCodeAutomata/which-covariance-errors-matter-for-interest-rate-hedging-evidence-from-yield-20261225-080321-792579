@@ -88,3 +88,20 @@ def load_changes(market: str, cache_dir: str = config.DATA_CACHE_DIR) -> pd.Data
     frame = frame.reset_index(drop=True)
     validate_changes(frame, market)
     return frame
+
+
+def load_reference_scores(market: str, cache_dir: str = config.DATA_CACHE_DIR) -> pd.DataFrame:
+    """Authors' published monthly validation scores and hedge positions of one market.
+
+    Columns: month (decision number from zero), portfolio, model, the score columns and the positions h2, h5, h10.
+    """
+    with zipfile.ZipFile(download_archive(cache_dir)) as archive:
+        with archive.open(config.REFERENCE_SCORES_MEMBER) as handle:
+            frame = pd.read_csv(handle, compression="gzip")
+    missing = {"market", "month", "portfolio", "model", "h2", "h5", "h10"} - set(frame.columns)
+    if missing:
+        raise DataError(f"Reference scores: missing columns {sorted(missing)}")
+    frame = frame[frame.market == market]
+    if frame.empty:
+        raise DataError(f"{market}: no reference scores")
+    return frame.reset_index(drop=True)
