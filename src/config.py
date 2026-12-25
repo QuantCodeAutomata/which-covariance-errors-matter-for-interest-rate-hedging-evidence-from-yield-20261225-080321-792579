@@ -172,6 +172,20 @@ THEORY_PAIRS = 750
 THEORY_SEED = 2612
 # Tolerance for identities and inequalities (numerical, not specified in the paper).
 THEORY_TOL = 1e-8
+# Maturity dimension of a synthetic pair; not specified, from the authors' code.
+THEORY_DIMENSION = 6
+# Instrument count of a synthetic pair; not specified, from the authors' code.
+THEORY_INSTRUMENTS = 3
+# Symmetric limit of the box set; not specified, from the authors' code.
+THEORY_BOX_LIMIT = 0.5
+# Multiple of I added to the random penalty matrix; not specified, from the authors' code.
+THEORY_PENALTY_FLOOR = 0.1
+# Covariance scale c of the Remark 2 check; not specified, from the authors' code.
+THEORY_SCALE = 1.3
+# Constraint violation accepted by the active-set solver (numerical).
+THEORY_FEASIBILITY_TOL = 1e-9
+# Error-covariance scale of the small-perturbation pairs of Remark 1 (numerical).
+THEORY_SMALL_ERROR = 1e-3
 # Curve dimension of the kernel check (Corollary 2).
 THEORY_KERNEL_D = 10
 # Instrument count of the kernel check (Corollary 2).

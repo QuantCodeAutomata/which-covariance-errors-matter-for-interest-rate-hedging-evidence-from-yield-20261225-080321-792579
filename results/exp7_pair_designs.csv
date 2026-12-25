@@ -1,0 +1,6 @@
+design,constraint_set,pairs,interior,unchanged position
+random,box,250,45,1
+random,simplex,250,4,29
+random,unconstrained,250,250,0
+kernel error,unconstrained,250,250,250
+small error,box,250,76,10

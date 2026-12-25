@@ -1,0 +1,21 @@
+result,statement,pairs,max_residual,violations
+Theorem 1,equivalence criterion (item 1),1250,0,0
+Theorem 1,metric projection (item 2),1250,1.371e-14,0
+Theorem 1,variational bound (item 3),1250,1.09801e-13,0
+Theorem 1,reference optimality r'dh >= 0 (item 3),1250,5.57548e-14,0
+Theorem 1,metric norm bound (item 3),1250,1.86517e-14,0
+Theorem 1,Euclidean bound (item 3),1250,3.0718e-15,0
+Proposition 1,0 <= ||dh||^2 <= R_C,1250,1.1151e-13,0
+Proposition 1,R_C <= -2e'dh - ||dh||^2,1250,2.19491e-13,0
+Proposition 1,-2e'dh - ||dh||^2 <= certificate,1250,2.84217e-14,0
+Proposition 1,exact slack identity,1250,1.13687e-13,0
+Proposition 2,D(h_hat) - D(h_C) >= curvature terms,1250,1.7053e-13,0
+Proposition 2,D(h_hat) - D(h_C) >= R_C >= 0,1250,1.1151e-13,0
+Proposition 2,g = -grad D(h_C)/2,1250,0,0
+Remark 2,scaled covariance equals rescaled penalty (Remark 2),1250,1.36787e-14,0
+Remark 2,position shift bound under scaling (Remark 2),1250,2.81154e-15,0
+Corollary 1,common-face displacement (Corollary 1),375,5.67063e-15,0
+Corollary 1,reduced certificate equals regret,375,2.93099e-14,0
+Theorem 1,interior identity dh = -Ahat^-1 g (item 4),625,1.50653e-14,0
+Proposition 1,certificate equals regret at interior pairs,625,9.9476e-14,0
+Remark 1,strict margin keeps the active face (Remark 1),270,0,0

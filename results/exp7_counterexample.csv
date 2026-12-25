@@ -1,0 +1,19 @@
+quantity,paper,paper_value,computed,abs_error
+squared error A,1/2,0.5,0.5,0
+squared error B,1,1,1,0
+orthogonality |K| A,0,0,0,0
+orthogonality |K| B,0,0,0,0
+target variance A,2,2,2,0
+target-instrument covariance A,1,1,1,0
+instrument variance A,1/2,0.5,0.5,0
+h_A,-5/3,-1.66667,-1.66667,0
+h_B,-10/11,-0.909091,-0.909091,0
+h_Full,-10/11,-0.909091,-0.909091,0
+hedged variance A,13/9,1.44444,1.44444,2.22045e-16
+hedged variance B,122/121,1.00826,1.00826,0
+g (A),5/11,0.454545,0.454545,0
+delta h (A),-25/33,-0.757576,-0.757576,1.11022e-16
+regret (A),125/198,0.631313,0.631313,3.33067e-16
+certificate (A),125/198,0.631313,0.631313,1.11022e-16
+residual variance of A at h_Full,50/121,0.413223,0.413223,5.55112e-17
+residual variance of A at h_A,25/18,1.38889,1.38889,2.22045e-16
