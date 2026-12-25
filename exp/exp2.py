@@ -8,7 +8,7 @@ import pandas as pd
 
 from src import config, diagnostics, reporting
 from src import representations as r
-from src.pipeline import load_history
+from src.pipeline import MarketHistory, load_history, perturbed_history
 from src.reporting import plt
 
 
@@ -20,6 +20,17 @@ def own_versus_full(projections: pd.DataFrame) -> pd.DataFrame:
     greater = wide.Own > wide[r.FULL]
     summary = greater.groupby("model", sort=False).agg(["sum", "size"]).reset_index()
     return summary.rename(columns={"sum": "cells_own_above_full", "size": "cells"})
+
+
+def perturbation_table(published: MarketHistory, perturbed: MarketHistory) -> pd.DataFrame:
+    """Table 5 rows of one market before and after the input perturbation."""
+    rows = []
+    for label, history in (("published", published), ("perturbed", perturbed)):
+        table = diagnostics.weighting_table(diagnostics.projection_table(history))
+        table = table[table.market != "All"]
+        table.insert(0, "inputs", label)
+        rows.append(table)
+    return pd.concat(rows, ignore_index=True)
 
 
 def plot_weighting(table: pd.DataFrame) -> None:
@@ -48,6 +59,11 @@ def main() -> None:
     reporting.save_table(diagnostics.decomposition_table(projections), "exp2_decomposition")
     reporting.save_table(diagnostics.inequality_summary(histories), "exp2_proposition2")
     reporting.save_table(own_versus_full(projections), "exp2_own_vs_full")
+    published = histories[config.MARKETS.index(config.PERTURBATION_MARKET)]
+    reporting.save_table(
+        perturbation_table(published, perturbed_history(config.PERTURBATION_MARKET)),
+        "exp2_perturbation_sensitivity",
+    )
     plot_weighting(table)
 
 

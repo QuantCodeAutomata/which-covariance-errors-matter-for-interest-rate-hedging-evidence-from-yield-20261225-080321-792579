@@ -97,6 +97,14 @@ TRANSACTION_COST_BP = 5.0
 # Daily intervals per year for annualized turnover (Section 3.1).
 PERIODS_PER_YEAR = 252
 
+# --- Sensitivity of the network fits to the arithmetic path -------------------
+# Market re-estimated after perturbing its inputs; not specified in the paper.
+PERTURBATION_MARKET = "JP"
+# Relative size of the Gaussian input perturbation; not specified in the paper.
+PERTURBATION_SCALE = 1e-15
+# Seed of the perturbation; not specified in the paper.
+PERTURBATION_SEED = 1
+
 # --- Controlled simulations (Section 7.1) -------------------------------------
 # Common-draw paths per scenario (Section 7.1).
 SIM_PATHS = 200

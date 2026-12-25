@@ -51,6 +51,8 @@ def test_exp1_workflow(slice_results):
 @pytest.mark.market_data
 def test_exp2_workflow(slice_results):
     exp2.main()
+    sensitivity = read(slice_results, "exp2_perturbation_sensitivity")
+    assert set(sensitivity.inputs) == {"published", "perturbed"}
     inequality = read(slice_results, "exp2_proposition2")
     assert not inequality.filter(like="violation").to_numpy().any()
     assert (read(slice_results, "exp2_projected_rmse").select_dtypes("number") >= 0).all().all()

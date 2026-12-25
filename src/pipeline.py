@@ -194,3 +194,13 @@ def load_history(market: str, use_cache: bool = True) -> MarketHistory:
     arrays = {key: value for key, value in vars(history).items() if key != "market"}
     np.savez(path, **arrays)
     return history
+
+
+def perturbed_history(market: str) -> MarketHistory:
+    """Estimation of one market after a relative input perturbation of rounding size."""
+    changes = load_changes(market)
+    noise = np.random.default_rng(config.PERTURBATION_SEED).standard_normal(
+        (len(changes), len(config.MATURITIES))
+    )
+    changes[tenor_columns()] *= 1 + config.PERTURBATION_SCALE * noise
+    return build_history(market, changes)
