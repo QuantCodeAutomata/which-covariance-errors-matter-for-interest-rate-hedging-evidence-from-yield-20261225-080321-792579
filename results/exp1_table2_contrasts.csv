@@ -1,0 +1,15 @@
+contrast,metric,cells,median_gap_bp,lower,significant_lower,significant_higher
+R-AE - AE,volatility,9,0.0929088,1,0,0
+R-AE - AE,ES,9,0.321584,2,0,0
+AE - PCA,volatility,9,-0.030904,7,2,0
+AE - PCA,ES,9,-0.0616749,7,1,0
+R-AE - W-PCA,volatility,9,0.0178074,1,1,0
+R-AE - W-PCA,ES,9,0.03601,3,1,0
+AE - Full,volatility,9,0.0291621,1,0,3
+AE - Full,ES,9,0.148153,2,0,2
+R-AE - Full,volatility,9,0.118985,0,0,1
+R-AE - Full,ES,9,0.420151,2,0,1
+AE - AE joint,volatility,9,-0.168901,9,4,0
+AE - AE joint,ES,9,-0.405848,9,1,0
+R-AE - R-AE joint,volatility,9,-0.257379,9,3,0
+R-AE - R-AE joint,ES,9,-0.55461,9,2,0

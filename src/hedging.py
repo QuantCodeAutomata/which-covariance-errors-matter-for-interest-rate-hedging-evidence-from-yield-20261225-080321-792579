@@ -129,3 +129,18 @@ def expected_shortfall(pnl: np.ndarray, tail: float = config.ES_TAIL) -> np.ndar
 def volatility(pnl: np.ndarray) -> np.ndarray:
     """Sample standard deviation of P&L along axis 0."""
     return np.std(pnl, axis=0, ddof=1)
+
+
+def duration_hedges() -> dict[str, np.ndarray]:
+    """Unhedged, DV01 (five-year instrument) and key-rate-duration positions (Appendix C).
+
+    The key-rate hedge splits each node's duration between neighbouring hedge
+    maturities by linear interpolation; both follow the authors' ``backtest.py``.
+    """
+    weights = target_weights()
+    keys = MATURITY[HEDGE_INDEX]
+    dv01 = np.zeros((len(keys), len(PORTFOLIOS)))
+    dv01[list(keys).index(5.0)] = -(MATURITY @ weights) / 5.0
+    shares = np.stack([np.interp(MATURITY, keys, unit) for unit in np.eye(len(keys))])
+    key_rate = -((shares * MATURITY) @ weights) / keys[:, None]
+    return {"Unhedged": np.zeros_like(dv01), "DV01": dv01, "KRD": key_rate}

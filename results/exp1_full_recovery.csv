@@ -1,0 +1,5 @@
+model,max_abs_volatility_gap_bp,max_abs_es_gap_bp
+PCA,5.72875e-14,1.83853e-13
+W-PCA,1.73195e-13,3.14415e-13
+AE,1.85629e-13,3.94351e-13
+R-AE,2.24709e-13,4.83169e-13
