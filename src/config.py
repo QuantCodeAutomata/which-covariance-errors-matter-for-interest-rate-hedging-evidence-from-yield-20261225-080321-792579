@@ -69,11 +69,11 @@ BOOTSTRAP_SEED = 412023
 HOLM_ALPHA = 0.05
 
 # --- Decision diagnostics (Section 6.3) ---------------------------------------
-# Distance to a limit below which a position is binding (not specified in the paper).
+# Distance to a limit below which a position is binding; not specified, from the authors' code.
 BOUND_TOL = 1e-8
-# Draws of the monthly block interval of the conditional split (not specified in the paper).
+# Draws of the monthly block interval of the conditional split; not specified, from the authors' code.
 CONDITIONAL_DRAWS = 9_999
-# Block length in months of that interval (not specified in the paper).
+# Block length in months of that interval; not specified, from the authors' code.
 CONDITIONAL_BLOCK = 12
 
 # --- Model selection (Sections 5.2 and 6.4) -----------------------------------

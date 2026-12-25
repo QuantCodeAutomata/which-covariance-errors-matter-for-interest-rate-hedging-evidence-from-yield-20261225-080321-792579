@@ -1,0 +1,5 @@
+model,cells_own_above_full,cells
+PCA,9,9
+W-PCA,9,9
+AE,9,9
+R-AE,9,9

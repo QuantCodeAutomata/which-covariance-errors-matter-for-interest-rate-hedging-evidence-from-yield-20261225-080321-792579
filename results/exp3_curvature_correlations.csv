@@ -1,0 +1,121 @@
+model,score,outcome,median_spearman
+PCA,F,distance,0.18733
+PCA,F,regret,0.773869
+PCA,F,pnl_change_mse,0.641841
+PCA,F,delta_mse,0.178815
+PCA,G,distance,0.398185
+PCA,G,regret,0.851252
+PCA,G,pnl_change_mse,0.708587
+PCA,G,delta_mse,0.215518
+PCA,metric,distance,0.674699
+PCA,metric,regret,0.981823
+PCA,metric,pnl_change_mse,0.825723
+PCA,metric,delta_mse,0.363539
+PCA,certificate,distance,0.714956
+PCA,certificate,regret,1
+PCA,certificate,pnl_change_mse,0.85976
+PCA,certificate,delta_mse,0.384023
+PCA,distance,distance,1
+PCA,distance,regret,0.714956
+PCA,distance,pnl_change_mse,0.691985
+PCA,distance,delta_mse,0.28153
+W-PCA,F,distance,0.0888864
+W-PCA,F,regret,0.678823
+W-PCA,F,pnl_change_mse,0.558718
+W-PCA,F,delta_mse,0.211338
+W-PCA,G,distance,0.238544
+W-PCA,G,regret,0.703581
+W-PCA,G,pnl_change_mse,0.573885
+W-PCA,G,delta_mse,0.22376
+W-PCA,metric,distance,0.714587
+W-PCA,metric,regret,0.980334
+W-PCA,metric,pnl_change_mse,0.846592
+W-PCA,metric,delta_mse,0.404556
+W-PCA,certificate,distance,0.773336
+W-PCA,certificate,regret,1
+W-PCA,certificate,pnl_change_mse,0.863739
+W-PCA,certificate,delta_mse,0.406311
+W-PCA,distance,distance,1
+W-PCA,distance,regret,0.773336
+W-PCA,distance,pnl_change_mse,0.749198
+W-PCA,distance,delta_mse,0.346416
+AE joint,F,distance,0.0424695
+AE joint,F,regret,0.591931
+AE joint,F,pnl_change_mse,0.500239
+AE joint,F,delta_mse,0.187537
+AE joint,G,distance,0.13753
+AE joint,G,regret,0.629835
+AE joint,G,pnl_change_mse,0.546931
+AE joint,G,delta_mse,0.211605
+AE joint,metric,distance,0.568763
+AE joint,metric,regret,0.966422
+AE joint,metric,pnl_change_mse,0.822934
+AE joint,metric,delta_mse,0.385796
+AE joint,certificate,distance,0.696702
+AE joint,certificate,regret,1
+AE joint,certificate,pnl_change_mse,0.872865
+AE joint,certificate,delta_mse,0.448536
+AE joint,distance,distance,1
+AE joint,distance,regret,0.696702
+AE joint,distance,pnl_change_mse,0.66318
+AE joint,distance,delta_mse,0.430842
+R-AE joint,F,distance,-0.0627964
+R-AE joint,F,regret,0.526874
+R-AE joint,F,pnl_change_mse,0.390643
+R-AE joint,F,delta_mse,0.174843
+R-AE joint,G,distance,-0.0830048
+R-AE joint,G,regret,0.475781
+R-AE joint,G,pnl_change_mse,0.360046
+R-AE joint,G,delta_mse,0.168076
+R-AE joint,metric,distance,0.47259
+R-AE joint,metric,regret,0.799739
+R-AE joint,metric,pnl_change_mse,0.671148
+R-AE joint,metric,delta_mse,0.381163
+R-AE joint,certificate,distance,0.688089
+R-AE joint,certificate,regret,1
+R-AE joint,certificate,pnl_change_mse,0.855185
+R-AE joint,certificate,delta_mse,0.50297
+R-AE joint,distance,distance,1
+R-AE joint,distance,regret,0.688089
+R-AE joint,distance,pnl_change_mse,0.654562
+R-AE joint,distance,delta_mse,0.473622
+AE,F,distance,0.177151
+AE,F,regret,0.724164
+AE,F,pnl_change_mse,0.604054
+AE,F,delta_mse,0.182528
+AE,G,distance,0.300438
+AE,G,regret,0.846989
+AE,G,pnl_change_mse,0.723862
+AE,G,delta_mse,0.0751271
+AE,metric,distance,0.580006
+AE,metric,regret,0.979396
+AE,metric,pnl_change_mse,0.827778
+AE,metric,delta_mse,0.228554
+AE,certificate,distance,0.654471
+AE,certificate,regret,1
+AE,certificate,pnl_change_mse,0.839764
+AE,certificate,delta_mse,0.259733
+AE,distance,distance,1
+AE,distance,regret,0.654471
+AE,distance,pnl_change_mse,0.569566
+AE,distance,delta_mse,0.189618
+R-AE,F,distance,0.192567
+R-AE,F,regret,0.573197
+R-AE,F,pnl_change_mse,0.552672
+R-AE,F,delta_mse,0.105301
+R-AE,G,distance,0.387448
+R-AE,G,regret,0.777613
+R-AE,G,pnl_change_mse,0.703905
+R-AE,G,delta_mse,0.192629
+R-AE,metric,distance,0.704897
+R-AE,metric,regret,0.95762
+R-AE,metric,pnl_change_mse,0.864479
+R-AE,metric,delta_mse,0.264691
+R-AE,certificate,distance,0.82205
+R-AE,certificate,regret,1
+R-AE,certificate,pnl_change_mse,0.890867
+R-AE,certificate,delta_mse,0.300897
+R-AE,distance,distance,1
+R-AE,distance,regret,0.82205
+R-AE,distance,pnl_change_mse,0.748772
+R-AE,distance,delta_mse,0.308302

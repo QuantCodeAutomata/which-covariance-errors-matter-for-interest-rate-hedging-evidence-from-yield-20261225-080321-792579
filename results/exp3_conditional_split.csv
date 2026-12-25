@@ -1,0 +1,3 @@
+outputs,decisions,lower_G,farther,farther_interior,higher_mse_farther,share_farther_pct,closer,higher_mse_closer,share_closer_pct,difference_pp,ci_low_pp,ci_high_pp
+refit,3159,2333,1628,1528,1132,69.5332,705,219,31.0638,38.4693,31.1676,45.8729
+joint,3159,1537,1085,1002,776,71.5207,452,112,24.7788,46.742,40.6492,52.6606
